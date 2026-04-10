@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kakatiya Grand Menu</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:#062c2c;
+    color:white;
+}
+
+/* HERO */
+.hero {
+    height:220px;
+    background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+
+.hero h1{
+    color:gold;
+    font-size:32px;
+}
+
+/* NAV */
+.tabs{
+    display:flex;
+    overflow:auto;
+    position:sticky;
+    top:0;
+    background:black;
+}
+
+.tabs button{
+    flex:1;
+    padding:12px;
+    border:none;
+    background:black;
+    color:white;
+    cursor:pointer;
+}
+
+.tabs button.active{
+    background:gold;
+    color:black;
+}
+
+/* MENU */
+.menu{
+    display:none;
+    padding:15px;
+}
+
+.menu.active{
+    display:block;
+}
+
+/* CARD */
+.card{
+    background:#0f3d3e;
+    margin:10px 0;
+    padding:12px;
+    border-radius:10px;
+    display:flex;
+    justify-content:space-between;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.04);
+    background:#155a5a;
+}
+
+/* HEAD */
+h2{
+    color:gold;
+    margin-top:20px;
+}
+
+/* SCROLL ANIMATION */
+.card{
+    opacity:0;
+    transform:translateY(20px);
+    animation:fadeIn 0.6s forwards;
+}
+
+@keyframes fadeIn{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:15px;
+    background:black;
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+<h1>Kakatiya Grand</h1>
+<p>Scan • Eat • Enjoy</p>
+</header>
+
+<nav class="tabs">
+<button class="active" onclick="showMenu('veg',event)">Veg</button>
+<button onclick="showMenu('nonveg',event)">Non-Veg</button>
+<button onclick="showMenu('tandoori',event)">Tandoori</button>
+<button onclick="showMenu('rice',event)">Rice</button>
+<button onclick="showMenu('biryani',event)">Biryani</button>
+</nav>
+
+<!-- VEG -->
+<section id="veg" class="menu active">
+<h2>Veg Starters</h2>
+
+<div class="card">Paneer Majestic <span>239</span></div>
+<div class="card">Chilli Paneer <span>229</span></div>
+<div class="card">Paneer Manchuria <span>229</span></div>
+<div class="card">Paneer 65 <span>229</span></div>
+<div class="card">Veg Manchuria <span>179</span></div>
+<div class="card">Mushroom Manchuria <span>199</span></div>
+<div class="card">Mushroom 65 <span>219</span></div>
+<div class="card">Mushroom Chilli <span>219</span></div>
+<div class="card">Mushroom Salt & Pepper <span>219</span></div>
+<div class="card">Crispy Corn <span>219</span></div>
+<div class="card">Fried Vegetable <span>189</span></div>
+<div class="card">Baby Corn Manchuria <span>199</span></div>
+<div class="card">Baby Corn Chilli <span>199</span></div>
+<div class="card">Baby Corn 65 <span>199</span></div>
+<div class="card">Baby Corn Salt Pepper <span>199</span></div>
+
+<h2>Kakatiya Specials Veg Starters</h2>
+<div class="card">Hunanna Paneer <span>249</span></div>
+<div class="card">Paneer Finger Papidi <span>259</span></div>
+<div class="card">Stick Paneer <span>279</span></div>
+
+<h2>Veg Curries</h2>
+<div class="card">Kadai Veg <span>179</span></div>
+<div class="card">Veg Keema Masala <span>189</span></div>
+<div class="card">Veg Kola Puri <span>189</span></div>
+<div class="card">Veg Kuptha Curry <span>199</span></div>
+<div class="card">Veg Saagwala Curry<span>189</span></div>
+<div class="card">Malai Kuptha Curry <span>199</span></div>
+<div class="card">Methi Chaman <span>199</span></div>
+<div class="card">Paneer Butter Masala <span>199</span></div>
+<div class="card">Paneer Nawab Dhar <span>219</span></div>
+<div class="card">Palak Paneer <span>199</span></div>
+<div class="card">Paneer Pasand Dija <span>279</span></div>
+<div class="card">Corn Palak <span>189</span></div>
+<div class="card">Paneer Tikka Masala <span>239</span></div>
+<div class="card">Kadai Mushroom <span>199</span></div>
+<div class="card">Veg Do Pyaza <span>220</span></div>
+<div class="card">Mushroom Masala <span>199</span></div>
+<div class="card">Kaju Masala <span>219</span></div>
+<div class="card">Kaju Tomato <span>219</span></div>
+<div class="card">Kaju Paneer <span>239</span></div>
+<div class="card">Baby Corn Masala <span>189</span></div>
+<div class="card">Dal Fry <span>99</span></div>
+<div class="card">Dal Tadka <span>119</span></div>
+<div class="card">Veg Hyderabadi <span>199</span></div>
+<div class="card">Kakatiya Special Curry <span>259</span></div>
+
+</section>
+
+<!-- NON VEG -->
+<section id="nonveg" class="menu">
+
+<h2>Egg Starters</h2>
+<div class="card">Egg Chilli <span>179</span></div>
+<div class="card">Egg 65 <span>189</span></div>
+<div class="card">Egg Manchuria <span>199</span></div>
+<div class="card">Egg Masala Omlet <span>59</span></div>
+
+<h2>Chicken Starters</h2>
+<div class="card">Crispy Chicken <span>279</span></div>
+<div class="card">Monako Chicken <span>299</span></div>
+<div class="card">Chicken Manchuria <span>229</span></div>
+<div class="card">Chilli Chicken <span>229</span></div>
+<div class="card">Chicken 65 <span>239</span></div>
+<div class="card">Dragon Chicken <span>259</span></div>
+<div class="card">Chicken 555 <span>249</span></div>
+<div class="card">Lemon Chicken <span>259</span></div>
+<div class="card">Schezwan Chicken <span>259</span></div>
+<div class="card">Teriyaki Chicken <span>269</span></div>
+<div class="card">Chicken Lollipop <span>249</span></div>
+<div class="card">Chicken Drumstick <span>239</span></div>
+
+<h2>Fish Starters</h2>
+<div class="card">Apollo Fish <span>239</span></div>
+<div class="card">Chilli Fish <span>239</span></div>
+<div class="card">Mongolian Fish <span>269</span></div>
+<div class="card">Fish Roast <span>259</span></div>
+<div class="card">Fish Fingers <span>269</span></div>
+
+<h2>Prawns Starters</h2>
+<div class="card">Hilliloose Prawns <span>269</span></div>
+<div class="card">Chilli Prawns <span>249</span></div>
+<div class="card">Prawns Fry <span>270</span></div>
+<div class="card">Prawns Roast <span>259</span></div>
+<div class="card">Prawns 65 <span>259</span></div>
+<div class="card">Prawns Manchuria <span>259</span></div>
+
+<h2>Mutton Starters</h2>
+<div class="card">Chilli Mutton <span>389</span></div>
+<div class="card">Mutton 65 <span>399</span></div>
+<div class="card">Mutton Manchuria <span>389</span></div>
+<div class="card">Mutton Fry <span>399</span></div>
+
+<h2>🍛 Non-Veg Curries</h2>
+
+<div class="card">Butter Chicken Masala <span>239</span></div>
+<div class="card">Kadai Chicken <span>239</span></div>
+<div class="card">Punjabi Chicken Masala <span>239</span></div>
+<div class="card">Chicken Tikka Masala <span>239</span></div>
+<div class="card">Afghani Chicken Curry <span>229</span></div>
+<div class="card">Moghlai Chicken Curry <span>239</span></div>
+<div class="card">Methi Chicken Curry <span>239</span></div>
+<div class="card">Andhra Chicken Curry (Bone) <span>219</span></div>
+<div class="card">Andhra Chicken Curry (Boneless) <span>239</span></div>
+<div class="card">Chicken Ra Ra Masala <span>229</span></div>
+<div class="card">Chicken Keema Masala <span>259</span></div>
+<div class="card">Chicken Chitti Naidu Curry <span>249</span></div>
+<div class="card">Egg Curry <span>159</span></div>
+<div class="card">Kadai Prawns <span>269</span></div>
+<div class="card">Prawns Masala <span>249</span></div>
+<div class="card">Fish Curry Masala <span>219</span></div>
+<div class="card">Mutton Curry <span>319</span></div>
+<div class="card">Kadai Mutton <span>329</span></div>
+<div class="card">Mutton Rojan Juice <span>339</span></div>
+
+</section>
+
+<!-- TANDOORI -->
+<section id="tandoori" class="menu">
+<h2>Tandoori</h2>
+
+<div class="card">Tandoori Chicken Half <span>269</span></div>
+<div class="card">Tandoori Chicken Full <span>499</span></div>
+<div class="card">Tangi Kabab <span>299</span></div>
+<div class="card">Lapiti Tikka <span>239</span></div>
+<div class="card">Murgh Malai Kabab <span>229</span></div>
+<div class="card">Chicken Tikka <span>229</span></div>
+<div class="card">Murgh Hariyali Tikka <span>229</span></div>
+<div class="card">Murgh Mirchi Kabab <span>239</span></div>
+<div class="card">Reshmi Kabab <span>249</span></div>
+<div class="card">Murgh Suneri Kabab <span>259</span></div>
+<div class="card">Corn Tikki <span>219</span></div>
+<div class="card">Tandoori Mushroom <span>199</span></div>
+<div class="card">Chicken Seekh Kabab <span>259</span></div>
+<div class="card">Mutton Seekh Kabab <span>329</span></div>
+<div class="card">Murgh Achari Tikka <span>249</span></div>
+<div class="card">Achari Fish Tikka <span>269</span></div>
+<div class="card">Fish Tikka <span>259</span></div>
+<div class="card">Banarsi Fish Tikka <span>299</span></div>
+<div class="card">Tandoori Prawn <span>289</span></div>
+<div class="card">Peri Peri Paneer Tikka <span>249</span></div>
+<div class="card">Achari Paneer Tikka <span>239</span></div>
+<div class="card">Paneer Tikka <span>239</span></div>
+<div class="card">Veg Hara Bhara Kabab <span>219</span></div>
+<div class="card">Mix Non Veg Platters <span>799</span></div>
+
+<h2>Bread Items</h2>
+<div class="card">Pulka <span>10</span></div>
+<div class="card">Roti <span>19</span></div>
+<div class="card">Butter Roti <span>25</span></div>
+<div class="card">Plain Naan <span>40</span></div>
+<div class="card">Butter Naan <span>50</span></div>
+<div class="card">Garlic Naan <span>55</span></div>
+<div class="card">Rumali Roti <span>25</span></div>
+<div class="card">Cheese Naan <span>80</span></div>
+<div class="card">Chicken Keema Naan <span>75</span></div>
+<div class="card">Mutton Keema Naan <span>99</span></div>
+<div class="card">Step Kulcha <span>75</span></div>
+<div class="card">Masala Kulcha <span>75</span></div>
+<div class="card">Paneer Kulcha <span>75</span></div>
+<div class="card">Tandoori Bread Basket <span>299</span></div>
+
+</section>
+
+<!-- RICE -->
+<section id="rice" class="menu">
+
+<h2>Veg Fried Rice</h2>
+<div class="card">Veg Fried Rice <span>149</span></div>
+<div class="card">Veg Schezwan Fried Rice <span>159</span></div>
+<div class="card">Special Veg Fried Rice <span>170</span></div>
+<div class="card">Mushroom Fried Rice <span>169</span></div>
+<div class="card">Paneer Fried Rice <span>169</span></div>
+<div class="card">Veg Noodles <span>149</span></div>
+<div class="card">Veg Schezwan Noodles <span>159</span></div>
+
+<h2>Non Veg Fried Rice</h2>
+<div class="card">Egg Fried Rice <span>159</span></div>
+<div class="card">Egg Schezwan Fried Rice <span>165</span></div>
+<div class="card">Chicken Fried Rice <span>179</span></div>
+<div class="card">Chicken Schezwan Fried Rice <span>189</span></div>
+<div class="card">Mix Non Veg Fried Rice <span>210</span></div>
+<div class="card">Chicken Schezwan Noodles <span>189</span></div>
+<div class="card">Chicken Noodles <span>179</span></div>
+<div class="card">Egg Noodles <span>149</span></div>
+<div class="card">American Non Veg Chopsuey <span>199</span></div>
+
+</section>
+
+<!-- BIRYANI -->
+<section id="biryani" class="menu">
+
+<h2>Veg Biryani</h2>
+<div class="card">Kaju Biryani <span>219</span></div>
+<div class="card">Kaju Paneer Biryani <span>239</span></div>
+<div class="card">Mushroom Biryani <span>199</span></div>
+<div class="card">Paneer Biryani <span>219</span></div>
+<div class="card">Ulavacharu Veg Biryani <span>229</span></div>
+<div class="card">Avakayi Biryani <span>219</span></div>
+<div class="card">Special Veg Biryani <span>239</span></div>
+
+<h2>Non Veg Biryani</h2>
+<div class="card">Egg Biryani <span>189</span></div>
+<div class="card">Chicken Dum Biryani <span>229</span></div>
+<div class="card">Fry Piece Biryani <span>239</span></div>
+<div class="card">Dilkush Biryani <span>319</span></div>
+<div class="card">Nepolian Biryani <span>329</span></div>
+<div class="card">Chicken Roast Biryani <span>269</span></div>
+<div class="card">Joint Roast Biryani <span>289</span></div>
+<div class="card">Chicken Mughlai Biryani <span>269</span></div>
+<div class="card">Chicken Tikka Biryani <span>269</span></div>
+<div class="card">Special Chicken Biryani <span>299</span></div>
+<div class="card">Chicken Thangadi Biryani <span>299</span></div>
+<div class="card">Tandoori Chicken Biryani <span>329</span></div>
+<div class="card">Chicken Dum & Keema Biryani <span>299</span></div>
+<div class="card">Ulavacharu Chicken Biryani <span>269</span></div>
+<div class="card">Prawns Biryani <span>289</span></div>
+<div class="card">Mutton Fry Piece Biryani <span>329</span></div>
+<div class="card">Fish Biryani <span>269</span></div>
+<div class="card">Mix Non Veg Biryani <span>339</span></div>
+
+<h2 style="text-align: center;">🍱 Combo Biryani</h2>
+
+<div class="combo">
+<h3 style="color: gold;">Kakatiya Special Pack - ₹999</h3>
+<p>Soup (2) • Starter (1) • Fried Rice (1) • Noodles (1) • Biryani (1) • Coke (2) • Dessert (1)</p>
+
+</div>
+
+<div class="combo">
+<h3 style="color: gold;">Family Pack - ₹699 / ₹729</h3>
+<p>Chicken Dum / Fry Piece Biryani • Chicken Starter (Guest Choice) • 1L Soft Drink (2)</p>
+
+</div>
+
+<div class="combo">
+<h3 style="color: gold;">Jumbo Pack - ₹1099 / ₹1199</h3>
+<p>Chicken Dum / Fry Piece Biryani • Chicken Starter (Guest Choice) • Mocktail (2)</p>
+
+</div>
+
+</section>
+
+<footer>© Kakatiya Grand</footer>
+
+<script>
+function showMenu(id,e){
+document.querySelectorAll('.menu').forEach(m=>m.classList.remove('active'));
+document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+e.target.classList.add('active');
+}
+</script>
+
+</body>
+</html>

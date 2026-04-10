@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0b2e2f;
+    color: #fff;
+}
+
+/* HERO */
+.hero {
+    height: 200px;
+    background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') center/cover;
+    position: relative;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.6);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay h1 {
+    color: gold;
+    font-size: 32px;
+}
+
+/* TABS */
+.tabs {
+    display: flex;
+    justify-content: space-around;
+    background: #000;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.tabs button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    background: black;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.tabs button.active {
+    background: gold;
+    color: black;
+}
+
+/* MENU */
+.menu {
+    display: none;
+    padding: 15px;
+}
+
+.menu.active {
+    display: block;
+}
+
+/* CARDS */
+.card {
+    background: #123f3f;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    background: #185a5a;
+}
+
+.card h3 {
+    margin: 0;
+}
+
+.card span {
+    color: gold;
+    font-weight: bold;
+}
+
+/* HEADINGS */
+h2 {
+    color: gold;
+    margin-top: 20px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: black;
+    margin-top: 20px;
+}
+
